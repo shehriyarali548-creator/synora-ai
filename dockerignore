@@ -1,0 +1,26 @@
+# Keep the Docker build context small
+.git
+.github
+node_modules
+**/node_modules
+.next
+**/.next
+.expo
+**/.expo
+dist
+build
+coverage
+*.log
+.env
+.env.*
+!.env.example
+
+# The API container does not need the web or mobile source
+apps/web
+apps/mobile
+
+# Local/editor/OS files
+.DS_Store
+.vscode
+.idea
+*.zip

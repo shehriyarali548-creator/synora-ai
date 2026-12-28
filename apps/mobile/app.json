@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "SYNORA AI",
+    "slug": "synora-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#080912"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.synora.ai"
+    },
+    "android": {
+      "package": "com.synora.ai"
+    }
+  }
+}
